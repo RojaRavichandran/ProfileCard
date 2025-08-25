@@ -1,0 +1,78 @@
+.profilecard{
+    margin: 100px;
+    padding-bottom: 20px;
+    border-radius: 4px;
+    background:white;
+    border: 3px solid black;
+}
+.top
+{
+    background-image: linear-gradient(#9ec6b5,rgb(104, 188, 207));
+    height: 200px;
+    border-radius: 4px 4px 0px 0px;
+}
+.bottom img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: #636569 solid;
+    margin-top: -115px;
+    padding: 5px;
+    background: white;
+    box-shadow: 0px 0px 70px orchid;
+}
+h3{
+    color: blACK;
+    padding: 5px;
+   margin: 0px auto;
+}
+h5
+{
+    color:darkgoldenrod;
+    padding-bottom: 10px;
+     margin: 0px auto;
+    text-decoration: underline;
+}
+p{
+    color: black;
+}
+.social-icons a i
+{
+ color: black;
+ padding: 10px;
+ height: 50px;
+ 
+}
+.social-icons
+{
+    margin: 10px auto;
+
+}
+.social-icons a i:hover
+{
+    color: rgb(17, 2, 115);
+}
+.skills
+{
+    display: flex;
+   
+    margin: 20px 40px;
+    padding: 20px;
+  
+    border-radius: 20px;
+    background-color: #6c6b6e54;
+    color: black;
+    box-shadow: 0px 0px 10px black;
+}
+.pro
+{
+    padding: 5px 10px;
+    border: 1px solid black;
+    margin: 10px;
+    background-color:  rgb(170, 202, 215);
+    border-radius: 5px;
+}
+.sq
+{
+    background-color: #cbddfc;
+}
